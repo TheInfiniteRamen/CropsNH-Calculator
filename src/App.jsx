@@ -1,7 +1,7 @@
 import { useMemo, useState } from 'react'
 import cropsData from './data/crops.json'
 import { fullResult, formatDuration, fmt } from './calc.js'
-import iconUrl from '../branding/icon-256.png'
+import iconUrl from '../icon/icon-256.png'
 
 const crops = [...cropsData].sort((a, b) => a.tier - b.tier || a.name.localeCompare(b.name))
 

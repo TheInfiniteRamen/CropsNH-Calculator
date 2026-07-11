@@ -1,6 +1,6 @@
 // Builds the app icon: the CropsNH Thiosulfine Flower texture, trimmed and centered to
 // fill the tile, with the regular GTNH symbol overlaid on top in the bottom-right corner.
-// Emits icon.png + PNG sizes + app.ico.   Run: node branding/gen-icon.mjs   (npm run icons)
+// Emits icon.png + PNG sizes + app.ico.   Run: node icon/gen-icon.mjs   (npm run icons)
 import sharp from 'sharp'
 import pngToIco from 'png-to-ico'
 import { writeFile } from 'node:fs/promises'
