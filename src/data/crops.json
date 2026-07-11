@@ -1,0 +1,3942 @@
+[
+ {
+  "tier": 1,
+  "name": "Brown Mushroom",
+  "soil": "Dirt",
+  "minSeedBed": "None",
+  "growthPoints": 400,
+  "preferences": [
+   "Mushroom",
+   "Wet",
+   "Swamp"
+  ],
+  "requirements": "Needs a light level of 9 or lower",
+  "baseDropChance": 0.95,
+  "drops": [
+   {
+    "count": 1,
+    "item": "Mushroom",
+    "chance": 100.0
+   }
+  ]
+ },
+ {
+  "tier": 1,
+  "name": "Red Mushroom",
+  "soil": "Dirt",
+  "minSeedBed": "None",
+  "growthPoints": 400,
+  "preferences": [
+   "Mushroom",
+   "Wet",
+   "Swamp"
+  ],
+  "requirements": "Needs a light level of 9 or lower",
+  "baseDropChance": 0.95,
+  "drops": [
+   {
+    "count": 1,
+    "item": "Mushroom",
+    "chance": 100.0
+   }
+  ]
+ },
+ {
+  "tier": 1,
+  "name": "Eyebulb",
+  "soil": "Netherrack",
+  "minSeedBed": "None",
+  "growthPoints": 450,
+  "preferences": [
+   "Spooky",
+   "Nether"
+  ],
+  "requirements": "",
+  "baseDropChance": 0.95,
+  "drops": [
+   {
+    "count": 1,
+    "item": "Eyebulb",
+    "chance": 100.0
+   }
+  ]
+ },
+ {
+  "tier": 1,
+  "name": "Andesite Lily",
+  "soil": "Stone",
+  "minSeedBed": "None",
+  "growthPoints": 600,
+  "preferences": [
+   "Mountain",
+   "Hills"
+  ],
+  "requirements": "Needs a block of andesite below",
+  "baseDropChance": 0.95,
+  "drops": [
+   {
+    "count": 1,
+    "item": "Andesite",
+    "chance": 100.0
+   }
+  ]
+ },
+ {
+  "tier": 1,
+  "name": "Basalt Lily",
+  "soil": "Stone",
+  "minSeedBed": "None",
+  "growthPoints": 600,
+  "preferences": [
+   "Mountain",
+   "Hills"
+  ],
+  "requirements": "Needs a block of basalt below",
+  "baseDropChance": 0.95,
+  "drops": [
+   {
+    "count": 9,
+    "item": "Basalt Dust",
+    "chance": 100.0
+   }
+  ]
+ },
+ {
+  "tier": 1,
+  "name": "Black Granite Lily",
+  "soil": "Stone",
+  "minSeedBed": "None",
+  "growthPoints": 600,
+  "preferences": [
+   "Mountain",
+   "Hills"
+  ],
+  "requirements": "Needs a block of black granite below",
+  "baseDropChance": 0.95,
+  "drops": [
+   {
+    "count": 9,
+    "item": "Black Granite Dust",
+    "chance": 100.0
+   }
+  ]
+ },
+ {
+  "tier": 1,
+  "name": "Deepslate Lily",
+  "soil": "Stone",
+  "minSeedBed": "None",
+  "growthPoints": 600,
+  "preferences": [
+   "Mountain",
+   "Hills"
+  ],
+  "requirements": "Needs a block of deepslate below",
+  "baseDropChance": 0.95,
+  "drops": [
+   {
+    "count": 9,
+    "item": "Deepslate Dust",
+    "chance": 100.0
+   }
+  ]
+ },
+ {
+  "tier": 1,
+  "name": "Diorite Lily",
+  "soil": "Stone",
+  "minSeedBed": "None",
+  "growthPoints": 600,
+  "preferences": [
+   "Mountain",
+   "Hills"
+  ],
+  "requirements": "Needs a block of diorite below",
+  "baseDropChance": 0.95,
+  "drops": [
+   {
+    "count": 1,
+    "item": "Diorite",
+    "chance": 100.0
+   }
+  ]
+ },
+ {
+  "tier": 1,
+  "name": "Granite Lily",
+  "soil": "Stone",
+  "minSeedBed": "None",
+  "growthPoints": 600,
+  "preferences": [
+   "Mountain",
+   "Hills"
+  ],
+  "requirements": "Needs a block of granite below",
+  "baseDropChance": 0.95,
+  "drops": [
+   {
+    "count": 1,
+    "item": "Granite",
+    "chance": 100.0
+   }
+  ]
+ },
+ {
+  "tier": 1,
+  "name": "Marble Lily",
+  "soil": "Stone",
+  "minSeedBed": "None",
+  "growthPoints": 600,
+  "preferences": [
+   "Mountain",
+   "Hills"
+  ],
+  "requirements": "Needs a block of marble below",
+  "baseDropChance": 0.95,
+  "drops": [
+   {
+    "count": 9,
+    "item": "Marble Dust",
+    "chance": 100.0
+   }
+  ]
+ },
+ {
+  "tier": 1,
+  "name": "Nether Stone Lily",
+  "soil": "Stone",
+  "minSeedBed": "None",
+  "growthPoints": 600,
+  "preferences": [
+   "Hot",
+   "Nether",
+   "Dry"
+  ],
+  "requirements": "Needs a block of netherrack below",
+  "baseDropChance": 0.95,
+  "drops": [
+   {
+    "count": 9,
+    "item": "Netherrack Dust",
+    "chance": 100.0
+   }
+  ]
+ },
+ {
+  "tier": 1,
+  "name": "Red Granite Lily",
+  "soil": "Stone",
+  "minSeedBed": "None",
+  "growthPoints": 600,
+  "preferences": [
+   "Mountain",
+   "Hills"
+  ],
+  "requirements": "Needs a block of red granite below",
+  "baseDropChance": 0.95,
+  "drops": [
+   {
+    "count": 9,
+    "item": "Red Granite Dust",
+    "chance": 100.0
+   }
+  ]
+ },
+ {
+  "tier": 1,
+  "name": "Sand Lily",
+  "soil": "Stone",
+  "minSeedBed": "None",
+  "growthPoints": 600,
+  "preferences": [
+   "Sandy",
+   "Hot",
+   "Dry"
+  ],
+  "requirements": "Needs a block of sand or Sandstone below",
+  "baseDropChance": 0.95,
+  "drops": [
+   {
+    "count": 4,
+    "item": "Sand",
+    "chance": 100.0
+   }
+  ]
+ },
+ {
+  "tier": 1,
+  "name": "Stone Lily",
+  "soil": "Stone",
+  "minSeedBed": "None",
+  "growthPoints": 600,
+  "preferences": [
+   "Mountain",
+   "Hills"
+  ],
+  "requirements": "Needs a block of stone below",
+  "baseDropChance": 0.95,
+  "drops": [
+   {
+    "count": 9,
+    "item": "Stone Dust",
+    "chance": 100.0
+   }
+  ]
+ },
+ {
+  "tier": 1,
+  "name": "Tuff Lily",
+  "soil": "Stone",
+  "minSeedBed": "None",
+  "growthPoints": 600,
+  "preferences": [
+   "Mountain",
+   "Hills"
+  ],
+  "requirements": "Needs a block of tuff below",
+  "baseDropChance": 0.95,
+  "drops": [
+   {
+    "count": 9,
+    "item": "Tuff Dust",
+    "chance": 100.0
+   }
+  ]
+ },
+ {
+  "tier": 1,
+  "name": "Potato",
+  "soil": "Farmland",
+  "minSeedBed": "None",
+  "growthPoints": 800,
+  "preferences": [
+   "Cold",
+   "Plains"
+  ],
+  "requirements": "Needs a light level of 9 or higher",
+  "baseDropChance": 0.95,
+  "drops": [
+   {
+    "count": 1,
+    "item": "Potato",
+    "chance": 100.0
+   }
+  ]
+ },
+ {
+  "tier": 1,
+  "name": "Clay Lily",
+  "soil": "Stone",
+  "minSeedBed": "None",
+  "growthPoints": 850,
+  "preferences": [
+   "Wet",
+   "Swamp",
+   "River"
+  ],
+  "requirements": "Needs a block of clay or hardened clay below",
+  "baseDropChance": 0.95,
+  "drops": [
+   {
+    "count": 1,
+    "item": "Clay",
+    "chance": 100.0
+   }
+  ]
+ },
+ {
+  "tier": 1,
+  "name": "End Stone Lily",
+  "soil": "Stone",
+  "minSeedBed": "None",
+  "growthPoints": 850,
+  "preferences": [
+   "End",
+   "Cold",
+   "Dry"
+  ],
+  "requirements": "Needs a block of end stone below",
+  "baseDropChance": 0.95,
+  "drops": [
+   {
+    "count": 2,
+    "item": "EndStone Dust",
+    "chance": 100.0
+   }
+  ]
+ },
+ {
+  "tier": 1,
+  "name": "Wheat",
+  "soil": "Farmland",
+  "minSeedBed": "None",
+  "growthPoints": 1000,
+  "preferences": [
+   "Lush",
+   "Plains"
+  ],
+  "requirements": "Needs a light level of 9 or higher",
+  "baseDropChance": 0.95,
+  "drops": [
+   {
+    "count": 1,
+    "item": "Wheat",
+    "chance": 100.0
+   }
+  ]
+ },
+ {
+  "tier": 1,
+  "name": "Acacia Bonsai",
+  "soil": "Dirt",
+  "minSeedBed": "None",
+  "growthPoints": 1200,
+  "preferences": [
+   "Savanna",
+   "Hot",
+   "Sparse",
+   "Plains"
+  ],
+  "requirements": "",
+  "baseDropChance": 0.95,
+  "drops": [
+   {
+    "count": 1,
+    "item": "Acacia Sapling",
+    "chance": 30.0
+   },
+   {
+    "count": 10,
+    "item": "Acacia Log",
+    "chance": 60.0
+   }
+  ]
+ },
+ {
+  "tier": 1,
+  "name": "Birch Bonsai",
+  "soil": "Dirt",
+  "minSeedBed": "None",
+  "growthPoints": 1200,
+  "preferences": [
+   "Hills",
+   "Forest"
+  ],
+  "requirements": "",
+  "baseDropChance": 0.95,
+  "drops": [
+   {
+    "count": 1,
+    "item": "Birch Sapling",
+    "chance": 30.0
+   },
+   {
+    "count": 10,
+    "item": "Birch Log",
+    "chance": 60.0
+   }
+  ]
+ },
+ {
+  "tier": 1,
+  "name": "Dark Oak Bonsai",
+  "soil": "Dirt",
+  "minSeedBed": "None",
+  "growthPoints": 1200,
+  "preferences": [
+   "Spooky",
+   "Dense",
+   "Forest"
+  ],
+  "requirements": "",
+  "baseDropChance": 0.95,
+  "drops": [
+   {
+    "count": 1,
+    "item": "Dark Oak Sapling",
+    "chance": 30.0
+   },
+   {
+    "count": 10,
+    "item": "Dark Oak Log",
+    "chance": 60.0
+   }
+  ]
+ },
+ {
+  "tier": 1,
+  "name": "Jungle Bonsai",
+  "soil": "Dirt",
+  "minSeedBed": "None",
+  "growthPoints": 1200,
+  "preferences": [
+   "Wet",
+   "Hot",
+   "Dense",
+   "Jungle"
+  ],
+  "requirements": "",
+  "baseDropChance": 0.95,
+  "drops": [
+   {
+    "count": 1,
+    "item": "Jungle Sapling",
+    "chance": 30.0
+   },
+   {
+    "count": 10,
+    "item": "Jungle Log",
+    "chance": 60.0
+   }
+  ]
+ },
+ {
+  "tier": 1,
+  "name": "Oak Bonsai",
+  "soil": "Dirt",
+  "minSeedBed": "None",
+  "growthPoints": 1200,
+  "preferences": [
+   "Hills",
+   "Forest",
+   "Plains"
+  ],
+  "requirements": "",
+  "baseDropChance": 0.95,
+  "drops": [
+   {
+    "count": 2,
+    "item": "Apple",
+    "chance": 5.0
+   },
+   {
+    "count": 1,
+    "item": "Oak Sapling",
+    "chance": 30.0
+   },
+   {
+    "count": 10,
+    "item": "Oak Log",
+    "chance": 60.0
+   }
+  ]
+ },
+ {
+  "tier": 1,
+  "name": "Rubber Bonsai",
+  "soil": "Dirt",
+  "minSeedBed": "None",
+  "growthPoints": 1200,
+  "preferences": [
+   "Coniferous",
+   "Forest"
+  ],
+  "requirements": "",
+  "baseDropChance": 0.95,
+  "drops": [
+   {
+    "count": 2,
+    "item": "Sticky Resin",
+    "chance": 5.0
+   },
+   {
+    "count": 1,
+    "item": "Rubber Tree Sapling",
+    "chance": 30.0
+   },
+   {
+    "count": 10,
+    "item": "Rubber Wood",
+    "chance": 60.0
+   }
+  ]
+ },
+ {
+  "tier": 1,
+  "name": "Slimy Bonsai",
+  "soil": "Dirt+slimy",
+  "minSeedBed": "None",
+  "growthPoints": 1200,
+  "preferences": [
+   "Wet",
+   "Swamp"
+  ],
+  "requirements": "",
+  "baseDropChance": 0.95,
+  "drops": [
+   {
+    "count": 1,
+    "item": "Slimy Sapling",
+    "chance": 30.0
+   },
+   {
+    "count": 4,
+    "item": "Congealed Green Slime",
+    "chance": 60.0
+   }
+  ]
+ },
+ {
+  "tier": 1,
+  "name": "Spruce Bonsai",
+  "soil": "Dirt",
+  "minSeedBed": "None",
+  "growthPoints": 1200,
+  "preferences": [
+   "Mountain",
+   "Coniferous",
+   "Forest"
+  ],
+  "requirements": "",
+  "baseDropChance": 0.95,
+  "drops": [
+   {
+    "count": 1,
+    "item": "Spruce Sapling",
+    "chance": 30.0
+   },
+   {
+    "count": 10,
+    "item": "Spruce Log",
+    "chance": 60.0
+   }
+  ]
+ },
+ {
+  "tier": 2,
+  "name": "Torchberry",
+  "soil": "Farmland",
+  "minSeedBed": "None",
+  "growthPoints": 150,
+  "preferences": [
+   "Hills",
+   "Forest"
+  ],
+  "requirements": "Needs a light level of 10 or lower",
+  "baseDropChance": 0.9,
+  "drops": [
+   {
+    "count": 1,
+    "item": "Torchberries",
+    "chance": 100.0
+   }
+  ]
+ },
+ {
+  "tier": 2,
+  "name": "Berry",
+  "soil": "Farmland",
+  "minSeedBed": "None",
+  "growthPoints": 200,
+  "preferences": [
+   "Dense",
+   "Forest"
+  ],
+  "requirements": "Needs a light level of 9 or higher",
+  "baseDropChance": 0.9,
+  "drops": [
+   {
+    "count": 3,
+    "item": "Berry",
+    "chance": 100.0
+   }
+  ]
+ },
+ {
+  "tier": 2,
+  "name": "Blackberry",
+  "soil": "Farmland",
+  "minSeedBed": "None",
+  "growthPoints": 200,
+  "preferences": [
+   "Lush",
+   "Wet",
+   "Dense"
+  ],
+  "requirements": "Needs a light level of 9 or higher",
+  "baseDropChance": 0.9,
+  "drops": [
+   {
+    "count": 3,
+    "item": "Blackberry",
+    "chance": 100.0
+   }
+  ]
+ },
+ {
+  "tier": 2,
+  "name": "Blueberry",
+  "soil": "Farmland",
+  "minSeedBed": "None",
+  "growthPoints": 200,
+  "preferences": [
+   "Lush",
+   "Hills",
+   "Forest"
+  ],
+  "requirements": "Needs a light level of 9 or higher",
+  "baseDropChance": 0.9,
+  "drops": [
+   {
+    "count": 3,
+    "item": "Blueberry",
+    "chance": 100.0
+   }
+  ]
+ },
+ {
+  "tier": 2,
+  "name": "Huckleberry",
+  "soil": "Farmland",
+  "minSeedBed": "None",
+  "growthPoints": 200,
+  "preferences": [
+   "Mountain",
+   "Hills",
+   "Cold",
+   "Plains"
+  ],
+  "requirements": "Needs a light level of 9 or higher",
+  "baseDropChance": 0.9,
+  "drops": [
+   {
+    "count": 1,
+    "item": "Huckleberry",
+    "chance": 100.0
+   }
+  ]
+ },
+ {
+  "tier": 2,
+  "name": "Maloberry",
+  "soil": "Farmland",
+  "minSeedBed": "None",
+  "growthPoints": 200,
+  "preferences": [
+   "Lush",
+   "Wet",
+   "Cold"
+  ],
+  "requirements": "Needs a light level of 9 or higher",
+  "baseDropChance": 0.9,
+  "drops": [
+   {
+    "count": 3,
+    "item": "Maloberry",
+    "chance": 100.0
+   }
+  ]
+ },
+ {
+  "tier": 2,
+  "name": "Raspberry",
+  "soil": "Farmland",
+  "minSeedBed": "None",
+  "growthPoints": 200,
+  "preferences": [
+   "Plains",
+   "Dry"
+  ],
+  "requirements": "Needs a light level of 9 or higher",
+  "baseDropChance": 0.9,
+  "drops": [
+   {
+    "count": 3,
+    "item": "Raspberry",
+    "chance": 100.0
+   }
+  ]
+ },
+ {
+  "tier": 2,
+  "name": "Strawberry",
+  "soil": "Farmland",
+  "minSeedBed": "None",
+  "growthPoints": 200,
+  "preferences": [
+   "Lush",
+   "Plains"
+  ],
+  "requirements": "Needs a light level of 9 or higher",
+  "baseDropChance": 0.9,
+  "drops": [
+   {
+    "count": 1,
+    "item": "Strawberry",
+    "chance": 100.0
+   }
+  ]
+ },
+ {
+  "tier": 2,
+  "name": "Bamboo Chutes",
+  "soil": "Dirt",
+  "minSeedBed": "None",
+  "growthPoints": 250,
+  "preferences": [
+   "Lush",
+   "Dense",
+   "Forest",
+   "Jungle"
+  ],
+  "requirements": "",
+  "baseDropChance": 0.9,
+  "drops": [
+   {
+    "count": 2,
+    "item": "Bamboo",
+    "chance": 100.0
+   }
+  ]
+ },
+ {
+  "tier": 2,
+  "name": "Olivia",
+  "soil": "Stone",
+  "minSeedBed": "None",
+  "growthPoints": 400,
+  "preferences": [
+   "Hills",
+   "Dry"
+  ],
+  "requirements": "Needs a block of olivine garnet below",
+  "baseDropChance": 0.9,
+  "drops": [
+   {
+    "count": 1,
+    "item": "Olivine",
+    "chance": 25.0
+   },
+   {
+    "count": 1,
+    "item": "Olivine Dust",
+    "chance": 75.0
+   }
+  ]
+ },
+ {
+  "tier": 2,
+  "name": "Sugar Cane",
+  "soil": "Sand+Dirt",
+  "minSeedBed": "None",
+  "growthPoints": 400,
+  "preferences": [
+   "Wet",
+   "Hot"
+  ],
+  "requirements": "",
+  "baseDropChance": 0.9,
+  "drops": [
+   {
+    "count": 2,
+    "item": "Sugar Canes",
+    "chance": 100.0
+   }
+  ]
+ },
+ {
+  "tier": 2,
+  "name": "Ivy",
+  "soil": "Farmland",
+  "minSeedBed": "None",
+  "growthPoints": 450,
+  "preferences": [
+   "Magical",
+   "Dense",
+   "Nether",
+   "Jungle"
+  ],
+  "requirements": "",
+  "baseDropChance": 0.9,
+  "drops": [
+   {
+    "count": 2,
+    "item": "Ivy",
+    "chance": 100.0
+   }
+  ]
+ },
+ {
+  "tier": 2,
+  "name": "Turnip",
+  "soil": "Farmland",
+  "minSeedBed": "None",
+  "growthPoints": 450,
+  "preferences": [
+   "Wet",
+   "Cold",
+   "Plains"
+  ],
+  "requirements": "Needs a light level of 9 or higher",
+  "baseDropChance": 0.9,
+  "drops": [
+   {
+    "count": 1,
+    "item": "Turnip",
+    "chance": 100.0
+   }
+  ]
+ },
+ {
+  "tier": 2,
+  "name": "Vine",
+  "soil": "Farmland",
+  "minSeedBed": "None",
+  "growthPoints": 450,
+  "preferences": [
+   "Lush",
+   "Wet",
+   "Jungle"
+  ],
+  "requirements": "",
+  "baseDropChance": 0.9,
+  "drops": [
+   {
+    "count": 2,
+    "item": "Vines",
+    "chance": 100.0
+   }
+  ]
+ },
+ {
+  "tier": 2,
+  "name": "Water Lily",
+  "soil": "Farmland",
+  "minSeedBed": "None",
+  "growthPoints": 450,
+  "preferences": [
+   "Wet",
+   "Swamp",
+   "River"
+  ],
+  "requirements": "",
+  "baseDropChance": 0.9,
+  "drops": [
+   {
+    "count": 2,
+    "item": "Pink Dye",
+    "chance": 200.0
+   },
+   {
+    "count": 2,
+    "item": "Lily Pad",
+    "chance": 800.0
+   }
+  ]
+ },
+ {
+  "tier": 2,
+  "name": "Wild Carrot",
+  "soil": "Farmland",
+  "minSeedBed": "None",
+  "growthPoints": 450,
+  "preferences": [
+   "Sandy",
+   "Hot",
+   "Plains"
+  ],
+  "requirements": "Needs a light level of 9 or higher",
+  "baseDropChance": 0.9,
+  "drops": [
+   {
+    "count": 1,
+    "item": "Wild Carrots",
+    "chance": 100.0
+   }
+  ]
+ },
+ {
+  "tier": 2,
+  "name": "Allium",
+  "soil": "Dirt",
+  "minSeedBed": "None",
+  "growthPoints": 600,
+  "preferences": [
+   "Sandy",
+   "Dry",
+   "Sparse"
+  ],
+  "requirements": "",
+  "baseDropChance": 0.9,
+  "drops": [
+   {
+    "count": 1,
+    "item": "Magenta Dye",
+    "chance": 100.0
+   }
+  ]
+ },
+ {
+  "tier": 2,
+  "name": "Azure Bluet",
+  "soil": "Dirt",
+  "minSeedBed": "None",
+  "growthPoints": 600,
+  "preferences": [
+   "Lush",
+   "Hills",
+   "Forest"
+  ],
+  "requirements": "",
+  "baseDropChance": 0.9,
+  "drops": [
+   {
+    "count": 1,
+    "item": "Light Gray Dye",
+    "chance": 100.0
+   }
+  ]
+ },
+ {
+  "tier": 2,
+  "name": "Blue Orchid",
+  "soil": "Dirt",
+  "minSeedBed": "None",
+  "growthPoints": 600,
+  "preferences": [
+   "Wet",
+   "Swamp"
+  ],
+  "requirements": "",
+  "baseDropChance": 0.9,
+  "drops": [
+   {
+    "count": 1,
+    "item": "Light Blue Dye",
+    "chance": 100.0
+   }
+  ]
+ },
+ {
+  "tier": 2,
+  "name": "Dandelion",
+  "soil": "Dirt",
+  "minSeedBed": "None",
+  "growthPoints": 600,
+  "preferences": [
+   "Forest",
+   "Plains"
+  ],
+  "requirements": "",
+  "baseDropChance": 0.9,
+  "drops": [
+   {
+    "count": 1,
+    "item": "Dandelion Yellow",
+    "chance": 100.0
+   }
+  ]
+ },
+ {
+  "tier": 2,
+  "name": "Dayflower",
+  "soil": "Dirt",
+  "minSeedBed": "None",
+  "growthPoints": 600,
+  "preferences": [
+   "Hills",
+   "Cold",
+   "Sparse"
+  ],
+  "requirements": "",
+  "baseDropChance": 0.9,
+  "drops": [
+   {
+    "count": 1,
+    "item": "Cyan Dye",
+    "chance": 100.0
+   }
+  ]
+ },
+ {
+  "tier": 2,
+  "name": "Orange Tulip",
+  "soil": "Dirt",
+  "minSeedBed": "None",
+  "growthPoints": 600,
+  "preferences": [
+   "Wet",
+   "Plains"
+  ],
+  "requirements": "",
+  "baseDropChance": 0.9,
+  "drops": [
+   {
+    "count": 1,
+    "item": "Orange Dye",
+    "chance": 100.0
+   }
+  ]
+ },
+ {
+  "tier": 2,
+  "name": "Oxeye Daisy",
+  "soil": "Dirt",
+  "minSeedBed": "None",
+  "growthPoints": 600,
+  "preferences": [
+   "Forest",
+   "Plains"
+  ],
+  "requirements": "",
+  "baseDropChance": 0.9,
+  "drops": [
+   {
+    "count": 1,
+    "item": "Light Gray Dye",
+    "chance": 100.0
+   }
+  ]
+ },
+ {
+  "tier": 2,
+  "name": "Pink Tulip",
+  "soil": "Dirt",
+  "minSeedBed": "None",
+  "growthPoints": 600,
+  "preferences": [
+   "Wet",
+   "Plains"
+  ],
+  "requirements": "",
+  "baseDropChance": 0.9,
+  "drops": [
+   {
+    "count": 1,
+    "item": "Pink Dye",
+    "chance": 100.0
+   }
+  ]
+ },
+ {
+  "tier": 2,
+  "name": "Poppy",
+  "soil": "Dirt",
+  "minSeedBed": "None",
+  "growthPoints": 600,
+  "preferences": [
+   "Hills",
+   "Plains"
+  ],
+  "requirements": "",
+  "baseDropChance": 0.9,
+  "drops": [
+   {
+    "count": 1,
+    "item": "Rose Red",
+    "chance": 100.0
+   }
+  ]
+ },
+ {
+  "tier": 2,
+  "name": "Purple Tulip",
+  "soil": "Dirt",
+  "minSeedBed": "None",
+  "growthPoints": 600,
+  "preferences": [
+   "Wet",
+   "Plains"
+  ],
+  "requirements": "",
+  "baseDropChance": 0.9,
+  "drops": [
+   {
+    "count": 1,
+    "item": "Purple Dye",
+    "chance": 100.0
+   }
+  ]
+ },
+ {
+  "tier": 2,
+  "name": "Red Tulip",
+  "soil": "Dirt",
+  "minSeedBed": "None",
+  "growthPoints": 600,
+  "preferences": [
+   "Hot",
+   "Plains"
+  ],
+  "requirements": "",
+  "baseDropChance": 0.9,
+  "drops": [
+   {
+    "count": 1,
+    "item": "Rose Red",
+    "chance": 100.0
+   }
+  ]
+ },
+ {
+  "tier": 2,
+  "name": "White Tulip",
+  "soil": "Dirt",
+  "minSeedBed": "None",
+  "growthPoints": 600,
+  "preferences": [
+   "Cold",
+   "Plains"
+  ],
+  "requirements": "",
+  "baseDropChance": 0.9,
+  "drops": [
+   {
+    "count": 1,
+    "item": "Light Gray Dye",
+    "chance": 100.0
+   }
+  ]
+ },
+ {
+  "tier": 2,
+  "name": "Barley",
+  "soil": "Farmland",
+  "minSeedBed": "None",
+  "growthPoints": 675,
+  "preferences": [
+   "Plains",
+   "Dry"
+  ],
+  "requirements": "Needs a light level of 9 or higher",
+  "baseDropChance": 0.9,
+  "drops": [
+   {
+    "count": 1,
+    "item": "Barley",
+    "chance": 100.0
+   }
+  ]
+ },
+ {
+  "tier": 2,
+  "name": "Carrot",
+  "soil": "Farmland",
+  "minSeedBed": "None",
+  "growthPoints": 800,
+  "preferences": [
+   "Sandy",
+   "Hot",
+   "Plains"
+  ],
+  "requirements": "Needs a light level of 9 or higher",
+  "baseDropChance": 0.9,
+  "drops": [
+   {
+    "count": 1,
+    "item": "Carrot",
+    "chance": 100.0
+   }
+  ]
+ },
+ {
+  "tier": 2,
+  "name": "Pumpkin",
+  "soil": "Farmland",
+  "minSeedBed": "None",
+  "growthPoints": 1000,
+  "preferences": [
+   "Wet",
+   "Plains"
+  ],
+  "requirements": "Needs a light level of 9 or higher",
+  "baseDropChance": 0.9,
+  "drops": [
+   {
+    "count": 1,
+    "item": "Pumpkin",
+    "chance": 100.0
+   }
+  ]
+ },
+ {
+  "tier": 2,
+  "name": "Flax",
+  "soil": "Farmland",
+  "minSeedBed": "None",
+  "growthPoints": 1200,
+  "preferences": [
+   "Sandy",
+   "Wet",
+   "Beach",
+   "River"
+  ],
+  "requirements": "",
+  "baseDropChance": 0.9,
+  "drops": [
+   {
+    "count": 1,
+    "item": "String",
+    "chance": 100.0
+   }
+  ]
+ },
+ {
+  "tier": 2,
+  "name": "Indigo",
+  "soil": "Dirt",
+  "minSeedBed": "None",
+  "growthPoints": 1200,
+  "preferences": [
+   "Lush",
+   "Wet"
+  ],
+  "requirements": "",
+  "baseDropChance": 0.9,
+  "drops": [
+   {
+    "count": 1,
+    "item": "Indigo Blossom",
+    "chance": 100.0
+   }
+  ]
+ },
+ {
+  "tier": 2,
+  "name": "Melon",
+  "soil": "Farmland",
+  "minSeedBed": "None",
+  "growthPoints": 1200,
+  "preferences": [
+   "Lush",
+   "Wet"
+  ],
+  "requirements": "Needs a light level of 9 or higher",
+  "baseDropChance": 0.9,
+  "drops": [
+   {
+    "count": 1,
+    "item": "Melon",
+    "chance": 33.33
+   },
+   {
+    "count": 4,
+    "item": "Melon Slice",
+    "chance": 66.66
+   }
+  ]
+ },
+ {
+  "tier": 2,
+  "name": "Soul Sand Lily",
+  "soil": "Stone",
+  "minSeedBed": "None",
+  "growthPoints": 2000,
+  "preferences": [
+   "Sandy",
+   "Spooky",
+   "Nether"
+  ],
+  "requirements": "Needs a block of soul sand below",
+  "baseDropChance": 0.9,
+  "drops": [
+   {
+    "count": 1,
+    "item": "Soul Sand",
+    "chance": 25.0
+   }
+  ]
+ },
+ {
+  "tier": 3,
+  "name": "Cactus",
+  "soil": "Sand",
+  "minSeedBed": "None",
+  "growthPoints": 450,
+  "preferences": [
+   "Sandy",
+   "Hot",
+   "Dry"
+  ],
+  "requirements": "",
+  "baseDropChance": 0.86,
+  "drops": [
+   {
+    "count": 1,
+    "item": "Cactus",
+    "chance": 100.0
+   }
+  ]
+ },
+ {
+  "tier": 3,
+  "name": "Garlic",
+  "soil": "Farmland",
+  "minSeedBed": "None",
+  "growthPoints": 450,
+  "preferences": [
+   "Plains",
+   "Dry"
+  ],
+  "requirements": "Needs a light level of 9 or higher",
+  "baseDropChance": 0.86,
+  "drops": [
+   {
+    "count": 1,
+    "item": "Garlic",
+    "chance": 100.0
+   }
+  ]
+ },
+ {
+  "tier": 3,
+  "name": "Thronvine",
+  "soil": "Netherrack",
+  "minSeedBed": "None",
+  "growthPoints": 450,
+  "preferences": [
+   "Nether",
+   "Dry"
+  ],
+  "requirements": "",
+  "baseDropChance": 0.86,
+  "drops": [
+   {
+    "count": 2,
+    "item": "Thornvines",
+    "chance": 100.0
+   }
+  ]
+ },
+ {
+  "tier": 3,
+  "name": "Blue Glowshroom",
+  "soil": "Dirt",
+  "minSeedBed": "None",
+  "growthPoints": 600,
+  "preferences": [
+   "Mushroom",
+   "Magical",
+   "Nether"
+  ],
+  "requirements": "",
+  "baseDropChance": 0.86,
+  "drops": [
+   {
+    "count": 1,
+    "item": "Blue Glowshroom",
+    "chance": 100.0
+   }
+  ]
+ },
+ {
+  "tier": 3,
+  "name": "Glowshroom",
+  "soil": "Dirt",
+  "minSeedBed": "None",
+  "growthPoints": 600,
+  "preferences": [
+   "Magical",
+   "Mushroom",
+   "Nether"
+  ],
+  "requirements": "",
+  "baseDropChance": 0.86,
+  "drops": [
+   {
+    "count": 1,
+    "item": "Glowshroom",
+    "chance": 100.0
+   }
+  ]
+ },
+ {
+  "tier": 3,
+  "name": "Green Glowshroom",
+  "soil": "Dirt",
+  "minSeedBed": "None",
+  "growthPoints": 600,
+  "preferences": [
+   "Mushroom",
+   "Magical",
+   "Nether"
+  ],
+  "requirements": "",
+  "baseDropChance": 0.86,
+  "drops": [
+   {
+    "count": 1,
+    "item": "Green Glowshroom",
+    "chance": 100.0
+   }
+  ]
+ },
+ {
+  "tier": 3,
+  "name": "Purple Glowshroom",
+  "soil": "Dirt",
+  "minSeedBed": "None",
+  "growthPoints": 600,
+  "preferences": [
+   "Mushroom",
+   "Magical",
+   "Nether"
+  ],
+  "requirements": "",
+  "baseDropChance": 0.86,
+  "drops": [
+   {
+    "count": 1,
+    "item": "Purple Glowshroom",
+    "chance": 100.0
+   }
+  ]
+ },
+ {
+  "tier": 3,
+  "name": "Flowering Vine",
+  "soil": "Farmland",
+  "minSeedBed": "None",
+  "growthPoints": 675,
+  "preferences": [
+   "Dense",
+   "Jungle"
+  ],
+  "requirements": "",
+  "baseDropChance": 0.86,
+  "drops": [
+   {
+    "count": 2,
+    "item": "Flowering Vines",
+    "chance": 100.0
+   }
+  ]
+ },
+ {
+  "tier": 3,
+  "name": "Cotton",
+  "soil": "Farmland",
+  "minSeedBed": "None",
+  "growthPoints": 900,
+  "preferences": [
+   "Hot",
+   "Dry"
+  ],
+  "requirements": "Needs a light level of 9 or higher",
+  "baseDropChance": 0.86,
+  "drops": [
+   {
+    "count": 1,
+    "item": "Cotton",
+    "chance": 100.0
+   }
+  ]
+ },
+ {
+  "tier": 3,
+  "name": "Cocoa",
+  "soil": "Farmland",
+  "minSeedBed": "None",
+  "growthPoints": 1700,
+  "preferences": [
+   "Lush",
+   "Wet",
+   "Dense",
+   "Jungle"
+  ],
+  "requirements": "Needs a light level of 9 or higher",
+  "baseDropChance": 0.86,
+  "drops": [
+   {
+    "count": 1,
+    "item": "Cocoa Beans",
+    "chance": 100.0
+   }
+  ]
+ },
+ {
+  "tier": 3,
+  "name": "Fertilia",
+  "soil": "Farmland",
+  "minSeedBed": "None",
+  "growthPoints": 1800,
+  "preferences": [
+   "Wet",
+   "Hot",
+   "Swamp"
+  ],
+  "requirements": "",
+  "baseDropChance": 0.86,
+  "drops": [
+   {
+    "count": 1,
+    "item": "Phosphate Dust",
+    "chance": 12.5
+   },
+   {
+    "count": 1,
+    "item": "Fertilizer",
+    "chance": 12.5
+   },
+   {
+    "count": 1,
+    "item": "Apatite Dust",
+    "chance": 12.5
+   },
+   {
+    "count": 1,
+    "item": "Calcite Dust",
+    "chance": 62.5
+   }
+  ]
+ },
+ {
+  "tier": 3,
+  "name": "Necrobloom",
+  "soil": "Farmland",
+  "minSeedBed": "None",
+  "growthPoints": 1800,
+  "preferences": [
+   "Dead",
+   "Wasteland"
+  ],
+  "requirements": "",
+  "baseDropChance": 0.86,
+  "drops": [
+   {
+    "count": 1,
+    "item": "Purple Dye",
+    "chance": 5.0
+   },
+   {
+    "count": 1,
+    "item": "Poison Powder",
+    "chance": 95.0
+   }
+  ]
+ },
+ {
+  "tier": 3,
+  "name": "Zomplant",
+  "soil": "Graveyard",
+  "minSeedBed": "None",
+  "growthPoints": 1800,
+  "preferences": [
+   "Dead",
+   "Wasteland"
+  ],
+  "requirements": "",
+  "baseDropChance": 0.86,
+  "drops": [
+   {
+    "count": 1,
+    "item": "Zombie Head",
+    "chance": 0.5
+   },
+   {
+    "count": 1,
+    "item": "Zombie Brain",
+    "chance": 1.5
+   },
+   {
+    "count": 1,
+    "item": "Rotten Flesh",
+    "chance": 98.0
+   }
+  ]
+ },
+ {
+  "tier": 3,
+  "name": "Glowflower",
+  "soil": "Dirt",
+  "minSeedBed": "None",
+  "growthPoints": 2000,
+  "preferences": [
+   "Magical",
+   "Lush",
+   "Wet",
+   "Forest"
+  ],
+  "requirements": "",
+  "baseDropChance": 0.86,
+  "drops": [
+   {
+    "count": 2,
+    "item": "Glowflower",
+    "chance": 100.0
+   }
+  ]
+ },
+ {
+  "tier": 4,
+  "name": "Sticky Cane",
+  "soil": "Sand+Dirt",
+  "minSeedBed": "None",
+  "growthPoints": 200,
+  "preferences": [
+   "Sandy",
+   "Wet",
+   "Hot"
+  ],
+  "requirements": "",
+  "baseDropChance": 0.81,
+  "drops": [
+   {
+    "count": 1,
+    "item": "Sticky Resin",
+    "chance": 100.0
+   }
+  ]
+ },
+ {
+  "tier": 4,
+  "name": "Blightberry",
+  "soil": "Netherrack",
+  "minSeedBed": "None",
+  "growthPoints": 300,
+  "preferences": [
+   "Nether",
+   "Dry"
+  ],
+  "requirements": "",
+  "baseDropChance": 0.81,
+  "drops": [
+   {
+    "count": 2,
+    "item": "Blightberry",
+    "chance": 100.0
+   }
+  ]
+ },
+ {
+  "tier": 4,
+  "name": "Duskberry",
+  "soil": "Netherrack",
+  "minSeedBed": "None",
+  "growthPoints": 300,
+  "preferences": [
+   "Hot",
+   "Nether"
+  ],
+  "requirements": "",
+  "baseDropChance": 0.81,
+  "drops": [
+   {
+    "count": 2,
+    "item": "Duskberry",
+    "chance": 100.0
+   }
+  ]
+ },
+ {
+  "tier": 4,
+  "name": "Skyberry",
+  "soil": "Netherrack",
+  "minSeedBed": "None",
+  "growthPoints": 300,
+  "preferences": [
+   "Nether",
+   "Dry"
+  ],
+  "requirements": "",
+  "baseDropChance": 0.81,
+  "drops": [
+   {
+    "count": 2,
+    "item": "Skyberry",
+    "chance": 100.0
+   }
+  ]
+ },
+ {
+  "tier": 4,
+  "name": "Stingberry",
+  "soil": "Netherrack",
+  "minSeedBed": "None",
+  "growthPoints": 300,
+  "preferences": [
+   "Hot",
+   "Nether"
+  ],
+  "requirements": "",
+  "baseDropChance": 0.81,
+  "drops": [
+   {
+    "count": 2,
+    "item": "Stingberry",
+    "chance": 100.0
+   }
+  ]
+ },
+ {
+  "tier": 4,
+  "name": "Canola",
+  "soil": "Farmland",
+  "minSeedBed": "None",
+  "growthPoints": 450,
+  "preferences": [
+   "Cold",
+   "Plains"
+  ],
+  "requirements": "",
+  "baseDropChance": 0.81,
+  "drops": [
+   {
+    "count": 1,
+    "item": "Canola Flower",
+    "chance": 100.0
+   }
+  ]
+ },
+ {
+  "tier": 4,
+  "name": "Goldfish",
+  "soil": "Farmland",
+  "minSeedBed": "None",
+  "growthPoints": 450,
+  "preferences": [
+   "Wet",
+   "Spooky",
+   "River"
+  ],
+  "requirements": "",
+  "baseDropChance": 0.81,
+  "drops": [
+   {
+    "count": 1,
+    "item": "Goldfish",
+    "chance": 60.0
+   }
+  ]
+ },
+ {
+  "tier": 4,
+  "name": "Moss",
+  "soil": "Farmland",
+  "minSeedBed": "None",
+  "growthPoints": 450,
+  "preferences": [
+   "Lush",
+   "Wet",
+   "Swamp"
+  ],
+  "requirements": "",
+  "baseDropChance": 0.81,
+  "drops": [
+   {
+    "count": 1,
+    "item": "Moss Patch",
+    "chance": 5.0
+   },
+   {
+    "count": 1,
+    "item": "Moss",
+    "chance": 30.0
+   },
+   {
+    "count": 1,
+    "item": "Tree Moss",
+    "chance": 65.0
+   }
+  ]
+ },
+ {
+  "tier": 4,
+  "name": "Saguaro Cactus",
+  "soil": "Sand",
+  "minSeedBed": "None",
+  "growthPoints": 450,
+  "preferences": [
+   "Sandy",
+   "Hot",
+   "Dry"
+  ],
+  "requirements": "Needs a light level of 9 or higher",
+  "baseDropChance": 0.81,
+  "drops": [
+   {
+    "count": 2,
+    "item": "Saguaro Cactus",
+    "chance": 50.0
+   },
+   {
+    "count": 3,
+    "item": "Saguaro Fruit",
+    "chance": 50.0
+   }
+  ]
+ },
+ {
+  "tier": 4,
+  "name": "Sugar Beet",
+  "soil": "Farmland",
+  "minSeedBed": "None",
+  "growthPoints": 450,
+  "preferences": [
+   "Wet",
+   "Cold"
+  ],
+  "requirements": "",
+  "baseDropChance": 0.81,
+  "drops": [
+   {
+    "count": 1,
+    "item": "Sugar Beet",
+    "chance": 100.0
+   }
+  ]
+ },
+ {
+  "tier": 4,
+  "name": "Inkbloom",
+  "soil": "Dirt",
+  "minSeedBed": "None",
+  "growthPoints": 600,
+  "preferences": [
+   "Wet",
+   "Ocean"
+  ],
+  "requirements": "",
+  "baseDropChance": 0.81,
+  "drops": [
+   {
+    "count": 1,
+    "item": "Ink Sac",
+    "chance": 100.0
+   }
+  ]
+ },
+ {
+  "tier": 4,
+  "name": "Chilly",
+  "soil": "Farmland",
+  "minSeedBed": "None",
+  "growthPoints": 800,
+  "preferences": [
+   "Lush",
+   "Hot"
+  ],
+  "requirements": "Needs a light level of 9 or higher",
+  "baseDropChance": 0.81,
+  "drops": [
+   {
+    "count": 1,
+    "item": "Chili Pepper",
+    "chance": 100.0
+   }
+  ]
+ },
+ {
+  "tier": 4,
+  "name": "Cucumber",
+  "soil": "Farmland",
+  "minSeedBed": "None",
+  "growthPoints": 800,
+  "preferences": [
+   "Lush",
+   "Hot"
+  ],
+  "requirements": "Needs a light level of 9 or higher",
+  "baseDropChance": 0.81,
+  "drops": [
+   {
+    "count": 1,
+    "item": "Cucumber",
+    "chance": 100.0
+   }
+  ]
+ },
+ {
+  "tier": 4,
+  "name": "Grape",
+  "soil": "Farmland",
+  "minSeedBed": "None",
+  "growthPoints": 800,
+  "preferences": [
+   "Hot",
+   "Dry",
+   "Sparse"
+  ],
+  "requirements": "Needs a light level of 9 or higher",
+  "baseDropChance": 0.81,
+  "drops": [
+   {
+    "count": 1,
+    "item": "Grape",
+    "chance": 100.0
+   }
+  ]
+ },
+ {
+  "tier": 4,
+  "name": "Lemon",
+  "soil": "Dirt",
+  "minSeedBed": "None",
+  "growthPoints": 800,
+  "preferences": [
+   "Hot",
+   "Dry",
+   "Plains"
+  ],
+  "requirements": "",
+  "baseDropChance": 0.81,
+  "drops": [
+   {
+    "count": 1,
+    "item": "Lemon",
+    "chance": 100.0
+   }
+  ]
+ },
+ {
+  "tier": 4,
+  "name": "Onion",
+  "soil": "Farmland",
+  "minSeedBed": "None",
+  "growthPoints": 800,
+  "preferences": [
+   "Sandy",
+   "Dry",
+   "Sparse"
+  ],
+  "requirements": "Needs a light level of 9 or higher",
+  "baseDropChance": 0.81,
+  "drops": [
+   {
+    "count": 1,
+    "item": "Onion",
+    "chance": 100.0
+   }
+  ]
+ },
+ {
+  "tier": 4,
+  "name": "Sapphirum",
+  "soil": "Stone",
+  "minSeedBed": "None",
+  "growthPoints": 800,
+  "preferences": [
+   "Wet",
+   "Cold",
+   "Ocean"
+  ],
+  "requirements": "Needs a block of sapphire below",
+  "baseDropChance": 0.81,
+  "drops": [
+   {
+    "count": 1,
+    "item": "Sapphire",
+    "chance": 25.0
+   },
+   {
+    "count": 1,
+    "item": "Sapphire Dust",
+    "chance": 75.0
+   }
+  ]
+ },
+ {
+  "tier": 4,
+  "name": "Tomato",
+  "soil": "Farmland",
+  "minSeedBed": "None",
+  "growthPoints": 800,
+  "preferences": [
+   "Wet",
+   "Hot"
+  ],
+  "requirements": "Needs a light level of 9 or higher",
+  "baseDropChance": 0.81,
+  "drops": [
+   {
+    "count": 1,
+    "item": "Max Tomato",
+    "chance": 25.0
+   },
+   {
+    "count": 1,
+    "item": "Tomato",
+    "chance": 75.0
+   }
+  ]
+ },
+ {
+  "tier": 4,
+  "name": "Belladonna",
+  "soil": "Farmland",
+  "minSeedBed": "None",
+  "growthPoints": 1100,
+  "preferences": [
+   "Wet",
+   "Spooky"
+  ],
+  "requirements": "",
+  "baseDropChance": 0.81,
+  "drops": [
+   {
+    "count": 1,
+    "item": "Belladonna Flower",
+    "chance": 100.0
+   }
+  ]
+ },
+ {
+  "tier": 4,
+  "name": "Glint Weed",
+  "soil": "Farmland",
+  "minSeedBed": "None",
+  "growthPoints": 1100,
+  "preferences": [
+   "Magical",
+   "Sandy",
+   "Plains"
+  ],
+  "requirements": "",
+  "baseDropChance": 0.81,
+  "drops": [
+   {
+    "count": 1,
+    "item": "Glint Weed",
+    "chance": 100.0
+   }
+  ]
+ },
+ {
+  "tier": 4,
+  "name": "Mandrake",
+  "soil": "Farmland",
+  "minSeedBed": "None",
+  "growthPoints": 1100,
+  "preferences": [
+   "Magical",
+   "Spooky"
+  ],
+  "requirements": "",
+  "baseDropChance": 0.41,
+  "drops": [
+   {
+    "count": 1,
+    "item": "Mandrake Root",
+    "chance": 100.0
+   }
+  ]
+ },
+ {
+  "tier": 4,
+  "name": "Snowbell",
+  "soil": "Farmland",
+  "minSeedBed": "None",
+  "growthPoints": 1100,
+  "preferences": [
+   "Cold",
+   "Snowy"
+  ],
+  "requirements": "",
+  "baseDropChance": 0.81,
+  "drops": [
+   {
+    "count": 1,
+    "item": "Cryolite Dust",
+    "chance": 2.5
+   },
+   {
+    "count": 1,
+    "item": "Snowball",
+    "chance": 10.0
+   },
+   {
+    "count": 1,
+    "item": "Icy Needle",
+    "chance": 89.0
+   }
+  ]
+ },
+ {
+  "tier": 4,
+  "name": "Water Artichoke",
+  "soil": "Farmland",
+  "minSeedBed": "None",
+  "growthPoints": 1100,
+  "preferences": [
+   "Wet",
+   "River",
+   "Ocean"
+  ],
+  "requirements": "Needs a light level of 9 or higher",
+  "baseDropChance": 0.81,
+  "drops": [
+   {
+    "count": 1,
+    "item": "Water Artichoke Globe",
+    "chance": 100.0
+   }
+  ]
+ },
+ {
+  "tier": 4,
+  "name": "Wolfsbane",
+  "soil": "Farmland",
+  "minSeedBed": "None",
+  "growthPoints": 1100,
+  "preferences": [
+   "Magical",
+   "Spooky",
+   "Forest"
+  ],
+  "requirements": "",
+  "baseDropChance": 0.81,
+  "drops": [
+   {
+    "count": 1,
+    "item": "Wolfsbane",
+    "chance": 100.0
+   }
+  ]
+ },
+ {
+  "tier": 4,
+  "name": "Oil Berry",
+  "soil": "Sand",
+  "minSeedBed": "None",
+  "growthPoints": 1200,
+  "preferences": [
+   "Hot",
+   "Wasteland"
+  ],
+  "requirements": "",
+  "baseDropChance": 0.81,
+  "drops": [
+   {
+    "count": 2,
+    "item": "Oil Berry",
+    "chance": 100.0
+   }
+  ]
+ },
+ {
+  "tier": 4,
+  "name": "Glowheat",
+  "soil": "Netherrack",
+  "minSeedBed": "None",
+  "growthPoints": 1500,
+  "preferences": [
+   "Hot",
+   "Nether",
+   "Plains"
+  ],
+  "requirements": "Needs a block of glowstone below",
+  "baseDropChance": 1.5,
+  "drops": [
+   {
+    "count": 1,
+    "item": "Glowstone Dust",
+    "chance": 100.0
+   }
+  ]
+ },
+ {
+  "tier": 4,
+  "name": "Salty Root",
+  "soil": "Farmland",
+  "minSeedBed": "None",
+  "growthPoints": 1600,
+  "preferences": [
+   "Sandy",
+   "Dead",
+   "Dry"
+  ],
+  "requirements": "",
+  "baseDropChance": 4.0,
+  "drops": [
+   {
+    "count": 1,
+    "item": "Salty Root",
+    "chance": 100.0
+   }
+  ]
+ },
+ {
+  "tier": 4,
+  "name": "Spidernip",
+  "soil": "Farmland",
+  "minSeedBed": "None",
+  "growthPoints": 2400,
+  "preferences": [
+   "Lush",
+   "Wet"
+  ],
+  "requirements": "",
+  "baseDropChance": 0.81,
+  "drops": [
+   {
+    "count": 1,
+    "item": "Spider Eye",
+    "chance": 16.67
+   },
+   {
+    "count": 1,
+    "item": "Cobweb",
+    "chance": 16.67
+   },
+   {
+    "count": 1,
+    "item": "String",
+    "chance": 66.66
+   }
+  ]
+ },
+ {
+  "tier": 4,
+  "name": "Tea",
+  "soil": "Farmland",
+  "minSeedBed": "None",
+  "growthPoints": 2400,
+  "preferences": [
+   "Wet",
+   "Hills",
+   "Hot"
+  ],
+  "requirements": "",
+  "baseDropChance": 0.81,
+  "drops": [
+   {
+    "count": 1,
+    "item": "Tea Leaf",
+    "chance": 100.0
+   }
+  ]
+ },
+ {
+  "tier": 4,
+  "name": "Tin Oreberry",
+  "soil": "Stone",
+  "minSeedBed": "None",
+  "growthPoints": 6000,
+  "preferences": [
+   "Mountain",
+   "Hills"
+  ],
+  "requirements": "Needs a block of tin below, and a light level of 10 or lower",
+  "baseDropChance": 0.81,
+  "drops": [
+   {
+    "count": 6,
+    "item": "Tin Oreberry",
+    "chance": 100.0
+   }
+  ]
+ },
+ {
+  "tier": 5,
+  "name": "Glowing Coral",
+  "soil": "Farmland",
+  "minSeedBed": "None",
+  "growthPoints": 450,
+  "preferences": [
+   "River",
+   "Ocean"
+  ],
+  "requirements": "Needs a block of glowstone below",
+  "baseDropChance": 0.77,
+  "drops": [
+   {
+    "count": 2,
+    "item": "Glowing Coral",
+    "chance": 100.0
+   }
+  ]
+ },
+ {
+  "tier": 5,
+  "name": "Papyrus",
+  "soil": "Farmland",
+  "minSeedBed": "None",
+  "growthPoints": 450,
+  "preferences": [
+   "Wet",
+   "Swamp",
+   "Jungle"
+  ],
+  "requirements": "",
+  "baseDropChance": 0.77,
+  "drops": [
+   {
+    "count": 1,
+    "item": "Paper",
+    "chance": 100.0
+   }
+  ]
+ },
+ {
+  "tier": 5,
+  "name": "Corpseplant",
+  "soil": "Graveyard",
+  "minSeedBed": "None",
+  "growthPoints": 800,
+  "preferences": [
+   "Dead",
+   "Spooky"
+  ],
+  "requirements": "",
+  "baseDropChance": 0.77,
+  "drops": [
+   {
+    "count": 1,
+    "item": "Bone",
+    "chance": 12.5
+   },
+   {
+    "count": 1,
+    "item": "Rotten Flesh",
+    "chance": 25.0
+   },
+   {
+    "count": 1,
+    "item": "Bone Meal",
+    "chance": 62.5
+   }
+  ]
+ },
+ {
+  "tier": 5,
+  "name": "Hemp",
+  "soil": "Farmland",
+  "minSeedBed": "None",
+  "growthPoints": 800,
+  "preferences": [
+   "Sandy",
+   "Dry"
+  ],
+  "requirements": "",
+  "baseDropChance": 0.77,
+  "drops": [
+   {
+    "count": 1,
+    "item": "Hemp Stem",
+    "chance": 100.0
+   }
+  ]
+ },
+ {
+  "tier": 5,
+  "name": "Gaia Wart",
+  "soil": "Soulsand",
+  "minSeedBed": "None",
+  "growthPoints": 1000,
+  "preferences": [
+   "Cold",
+   "Snowy"
+  ],
+  "requirements": "Needs a block of snow below",
+  "baseDropChance": 0.8,
+  "drops": [
+   {
+    "count": 1,
+    "item": "Gaia Wart",
+    "chance": 100.0
+   }
+  ]
+ },
+ {
+  "tier": 5,
+  "name": "Nickelback",
+  "soil": "Stone",
+  "minSeedBed": "None",
+  "growthPoints": 1000,
+  "preferences": [
+   "Lush",
+   "Plains"
+  ],
+  "requirements": "Needs a block of nickel below",
+  "baseDropChance": 0.77,
+  "drops": [
+   {
+    "count": 1,
+    "item": "Nickelback",
+    "chance": 100.0
+   }
+  ]
+ },
+ {
+  "tier": 5,
+  "name": "Tine",
+  "soil": "Stone",
+  "minSeedBed": "None",
+  "growthPoints": 1000,
+  "preferences": [
+   "Mountain",
+   "Hills"
+  ],
+  "requirements": "Needs a block of tin below",
+  "baseDropChance": 0.77,
+  "drops": [
+   {
+    "count": 1,
+    "item": "Tine Twig",
+    "chance": 100.0
+   }
+  ]
+ },
+ {
+  "tier": 5,
+  "name": "Mana Bean",
+  "soil": "Thaum Logs",
+  "minSeedBed": "None",
+  "growthPoints": 2000,
+  "preferences": [
+   "Magical",
+   "Forest"
+  ],
+  "requirements": "Needs a mixed crystal cluster below",
+  "baseDropChance": 0.77,
+  "drops": [
+   {
+    "count": 1,
+    "item": "Mana Bean Terra",
+    "chance": 16.66
+   },
+   {
+    "count": 1,
+    "item": "Mana Bean Aer",
+    "chance": 16.66
+   },
+   {
+    "count": 1,
+    "item": "Mana Bean Ignis",
+    "chance": 16.66
+   },
+   {
+    "count": 1,
+    "item": "Mana Bean Aqua",
+    "chance": 16.66
+   },
+   {
+    "count": 1,
+    "item": "Mana Bean Ordo",
+    "chance": 16.66
+   },
+   {
+    "count": 1,
+    "item": "Mana Bean Perditio",
+    "chance": 16.66
+   }
+  ]
+ },
+ {
+  "tier": 5,
+  "name": "Nether Wart",
+  "soil": "Soulsand",
+  "minSeedBed": "None",
+  "growthPoints": 2000,
+  "preferences": [
+   "Hot",
+   "Nether"
+  ],
+  "requirements": "",
+  "baseDropChance": 2.0,
+  "drops": [
+   {
+    "count": 1,
+    "item": "Nether Wart",
+    "chance": 100.0
+   }
+  ]
+ },
+ {
+  "tier": 5,
+  "name": "Hops",
+  "soil": "Farmland",
+  "minSeedBed": "None",
+  "growthPoints": 2400,
+  "preferences": [
+   "Lush",
+   "Plains"
+  ],
+  "requirements": "Needs a light level of 9 or higher",
+  "baseDropChance": 0.77,
+  "drops": [
+   {
+    "count": 1,
+    "item": "Hops",
+    "chance": 100.0
+   }
+  ]
+ },
+ {
+  "tier": 5,
+  "name": "Cinderpearl",
+  "soil": "Dirt",
+  "minSeedBed": "None",
+  "growthPoints": 4000,
+  "preferences": [
+   "Magical",
+   "Hot",
+   "Dry"
+  ],
+  "requirements": "Needs a block of blaze below",
+  "baseDropChance": 0.77,
+  "drops": [
+   {
+    "count": 1,
+    "item": "Cinderpearl",
+    "chance": 100.0
+   }
+  ]
+ },
+ {
+  "tier": 5,
+  "name": "Shimmerleaf",
+  "soil": "Dirt",
+  "minSeedBed": "None",
+  "growthPoints": 4000,
+  "preferences": [
+   "Magical",
+   "Lush"
+  ],
+  "requirements": "Needs a block of quicksilver below",
+  "baseDropChance": 0.77,
+  "drops": [
+   {
+    "count": 1,
+    "item": "Shimmerleaf",
+    "chance": 100.0
+   }
+  ]
+ },
+ {
+  "tier": 5,
+  "name": "Aluminium Oreberry",
+  "soil": "Stone",
+  "minSeedBed": "None",
+  "growthPoints": 6000,
+  "preferences": [
+   "Cold",
+   "Dry"
+  ],
+  "requirements": "Needs a block of aluminium below, and a light level of 10 or lower",
+  "baseDropChance": 0.77,
+  "drops": [
+   {
+    "count": 6,
+    "item": "Aluminum Oreberry",
+    "chance": 100.0
+   }
+  ]
+ },
+ {
+  "tier": 5,
+  "name": "Ardite Oreberry",
+  "soil": "Stone",
+  "minSeedBed": "None",
+  "growthPoints": 6000,
+  "preferences": [
+   "Hot",
+   "Nether"
+  ],
+  "requirements": "Needs a block of ardite below, and a light level of 10 or lower",
+  "baseDropChance": 0.77,
+  "drops": [
+   {
+    "count": 6,
+    "item": "Ardite Nugget",
+    "chance": 100.0
+   }
+  ]
+ },
+ {
+  "tier": 5,
+  "name": "Cobalt Oreberry",
+  "soil": "Stone",
+  "minSeedBed": "None",
+  "growthPoints": 6000,
+  "preferences": [
+   "Nether",
+   "Dry"
+  ],
+  "requirements": "Needs a block of cobalt below, and a light level of 10 or lower",
+  "baseDropChance": 0.77,
+  "drops": [
+   {
+    "count": 1,
+    "item": "Cobalt Nugget",
+    "chance": 100.0
+   }
+  ]
+ },
+ {
+  "tier": 5,
+  "name": "Copper Oreberry",
+  "soil": "Stone",
+  "minSeedBed": "None",
+  "growthPoints": 6000,
+  "preferences": [
+   "Savanna",
+   "Sandy",
+   "Hot"
+  ],
+  "requirements": "Needs a block of copper below, and a light level of 10 or lower",
+  "baseDropChance": 0.77,
+  "drops": [
+   {
+    "count": 6,
+    "item": "Copper Oreberry",
+    "chance": 100.0
+   }
+  ]
+ },
+ {
+  "tier": 5,
+  "name": "Essence Berry",
+  "soil": "Stone",
+  "minSeedBed": "None",
+  "growthPoints": 6000,
+  "preferences": [
+   "Magical",
+   "Dead"
+  ],
+  "requirements": "Needs a skull below",
+  "baseDropChance": 0.77,
+  "drops": [
+   {
+    "count": 6,
+    "item": "Concentrated Essence Berry",
+    "chance": 100.0
+   }
+  ]
+ },
+ {
+  "tier": 5,
+  "name": "Gold Oreberry",
+  "soil": "Stone",
+  "minSeedBed": "None",
+  "growthPoints": 6000,
+  "preferences": [
+   "Sandy",
+   "Mesa"
+  ],
+  "requirements": "Needs a block of gold below, and a light level of 10 or lower",
+  "baseDropChance": 0.77,
+  "drops": [
+   {
+    "count": 6,
+    "item": "Gold Oreberry",
+    "chance": 100.0
+   }
+  ]
+ },
+ {
+  "tier": 5,
+  "name": "Iron Oreberry",
+  "soil": "Stone",
+  "minSeedBed": "None",
+  "growthPoints": 6000,
+  "preferences": [
+   "Mountain",
+   "Hills"
+  ],
+  "requirements": "Needs a block of iron below, and a light level of 10 or lower",
+  "baseDropChance": 0.77,
+  "drops": [
+   {
+    "count": 6,
+    "item": "Iron Oreberry",
+    "chance": 100.0
+   }
+  ]
+ },
+ {
+  "tier": 6,
+  "name": "Corium",
+  "soil": "Farmland",
+  "minSeedBed": "None",
+  "growthPoints": 800,
+  "preferences": [
+   "Forest",
+   "Plains"
+  ],
+  "requirements": "",
+  "baseDropChance": 0.74,
+  "drops": [
+   {
+    "count": 1,
+    "item": "Leather",
+    "chance": 100.0
+   }
+  ]
+ },
+ {
+  "tier": 6,
+  "name": "Bauxia",
+  "soil": "Stone",
+  "minSeedBed": "None",
+  "growthPoints": 1200,
+  "preferences": [
+   "Cold",
+   "Dry"
+  ],
+  "requirements": "Needs a block of aluminium or bauxite below",
+  "baseDropChance": 0.74,
+  "drops": [
+   {
+    "count": 1,
+    "item": "Bauxia Leaf",
+    "chance": 100.0
+   }
+  ]
+ },
+ {
+  "tier": 6,
+  "name": "Coppon",
+  "soil": "Stone",
+  "minSeedBed": "None",
+  "growthPoints": 1200,
+  "preferences": [
+   "Savanna",
+   "Sandy",
+   "Hot"
+  ],
+  "requirements": "Needs a block of copper below",
+  "baseDropChance": 0.74,
+  "drops": [
+   {
+    "count": 1,
+    "item": "Coppon Fiber",
+    "chance": 100.0
+   }
+  ]
+ },
+ {
+  "tier": 6,
+  "name": "Egg Plant",
+  "soil": "Farmland",
+  "minSeedBed": "None",
+  "growthPoints": 1200,
+  "preferences": [
+   "Forest",
+   "Plains"
+  ],
+  "requirements": "Needs a light level of 9 or higher",
+  "baseDropChance": 0.74,
+  "drops": [
+   {
+    "count": 1,
+    "item": "Raw Chicken",
+    "chance": 10.0
+   },
+   {
+    "count": 1,
+    "item": "Feather",
+    "chance": 30.0
+   },
+   {
+    "count": 1,
+    "item": "Egg",
+    "chance": 60.0
+   }
+  ]
+ },
+ {
+  "tier": 6,
+  "name": "Galvania",
+  "soil": "Stone",
+  "minSeedBed": "None",
+  "growthPoints": 1200,
+  "preferences": [
+   "Hot",
+   "Dry"
+  ],
+  "requirements": "Needs a block of zinc or sphalerite below",
+  "baseDropChance": 0.74,
+  "drops": [
+   {
+    "count": 1,
+    "item": "Galvania Leaf",
+    "chance": 100.0
+   }
+  ]
+ },
+ {
+  "tier": 6,
+  "name": "Plumbilia",
+  "soil": "Stone",
+  "minSeedBed": "None",
+  "growthPoints": 1200,
+  "preferences": [
+   "Savanna",
+   "Plains"
+  ],
+  "requirements": "Needs a block of lead or galena below",
+  "baseDropChance": 0.74,
+  "drops": [
+   {
+    "count": 1,
+    "item": "Plumbilia Leaf",
+    "chance": 100.0
+   }
+  ]
+ },
+ {
+  "tier": 6,
+  "name": "Slimeplant",
+  "soil": "Dirt",
+  "minSeedBed": "None",
+  "growthPoints": 1200,
+  "preferences": [
+   "Wet",
+   "Swamp"
+  ],
+  "requirements": "",
+  "baseDropChance": 0.74,
+  "drops": [
+   {
+    "count": 1,
+    "item": "Slimeball",
+    "chance": 100.0
+   }
+  ]
+ },
+ {
+  "tier": 6,
+  "name": "Redstraw",
+  "soil": "Farmland",
+  "minSeedBed": "None",
+  "growthPoints": 1500,
+  "preferences": [
+   "Hot",
+   "Plains"
+  ],
+  "requirements": "Needs a block of redstone below, and a light level between 5-12",
+  "baseDropChance": 0.85,
+  "drops": [
+   {
+    "count": 1,
+    "item": "RedStone Dust",
+    "chance": 100.0
+   }
+  ]
+ },
+ {
+  "tier": 6,
+  "name": "Milk Wart",
+  "soil": "Farmland",
+  "minSeedBed": "None",
+  "growthPoints": 2400,
+  "preferences": [
+   "Lush",
+   "Plains"
+  ],
+  "requirements": "",
+  "baseDropChance": 0.74,
+  "drops": [
+   {
+    "count": 1,
+    "item": "Milk Wart",
+    "chance": 100.0
+   }
+  ]
+ },
+ {
+  "tier": 6,
+  "name": "Cassitine",
+  "soil": "Stone",
+  "minSeedBed": "None",
+  "growthPoints": 2800,
+  "preferences": [
+   "Cold",
+   "Sparse",
+   "Dry"
+  ],
+  "requirements": "Needs a block of tin below",
+  "baseDropChance": 0.74,
+  "drops": [
+   {
+    "count": 1,
+    "item": "Tiny Pile of Tin Dust",
+    "chance": 100.0
+   }
+  ]
+ },
+ {
+  "tier": 6,
+  "name": "Ferrofern",
+  "soil": "Stone",
+  "minSeedBed": "None",
+  "growthPoints": 2800,
+  "preferences": [
+   "Mountain",
+   "Hills"
+  ],
+  "requirements": "Needs a block of iron below",
+  "baseDropChance": 0.74,
+  "drops": [
+   {
+    "count": 1,
+    "item": "Ferrofern Leaf",
+    "chance": 100.0
+   }
+  ]
+ },
+ {
+  "tier": 6,
+  "name": "Malaxia",
+  "soil": "Stone",
+  "minSeedBed": "None",
+  "growthPoints": 2800,
+  "preferences": [
+   "Lush",
+   "Plains"
+  ],
+  "requirements": "Needs a block of copper below",
+  "baseDropChance": 0.74,
+  "drops": [
+   {
+    "count": 1,
+    "item": "Tiny Pile of Copper Dust",
+    "chance": 100.0
+   }
+  ]
+ },
+ {
+  "tier": 6,
+  "name": "Plumbshade",
+  "soil": "Stone",
+  "minSeedBed": "None",
+  "growthPoints": 2800,
+  "preferences": [
+   "Wet",
+   "Hot"
+  ],
+  "requirements": "Needs a block of lead or galena below",
+  "baseDropChance": 0.74,
+  "drops": [
+   {
+    "count": 1,
+    "item": "Tiny Pile of Lead Dust",
+    "chance": 100.0
+   }
+  ]
+ },
+ {
+  "tier": 6,
+  "name": "Bobs-Yer-Uncle-Ranks",
+  "soil": "Stone",
+  "minSeedBed": "None",
+  "growthPoints": 3000,
+  "preferences": [
+   "Mountain",
+   "Hills"
+  ],
+  "requirements": "Needs a block of emerald below",
+  "baseDropChance": 0.74,
+  "drops": [
+   {
+    "count": 1,
+    "item": "Bobs-Yer-Uncle-Berry",
+    "chance": 100.0
+   }
+  ]
+ },
+ {
+  "tier": 6,
+  "name": "Blazereed",
+  "soil": "Netherrack",
+  "minSeedBed": "None",
+  "growthPoints": 3600,
+  "preferences": [
+   "Hot",
+   "Nether"
+  ],
+  "requirements": "",
+  "baseDropChance": 0.74,
+  "drops": [
+   {
+    "count": 1,
+    "item": "Blaze Rod",
+    "chance": 25.0
+   },
+   {
+    "count": 1,
+    "item": "Blaze Powder",
+    "chance": 75.0
+   }
+  ]
+ },
+ {
+  "tier": 6,
+  "name": "Trollplant",
+  "soil": "Brick",
+  "minSeedBed": "None",
+  "growthPoints": 4800,
+  "preferences": [
+   "Spooky",
+   "Swamp"
+  ],
+  "requirements": "",
+  "baseDropChance": 0.74,
+  "drops": [
+   {
+    "count": 1,
+    "item": "Plutonium 241 Dust",
+    "chance": 12.5
+   },
+   {
+    "count": 1,
+    "item": "Scrap",
+    "chance": 12.5
+   },
+   {
+    "count": 1,
+    "item": "Plantball",
+    "chance": 12.5
+   },
+   {
+    "count": 1,
+    "item": "Spinel",
+    "chance": 62.5
+   }
+  ]
+ },
+ {
+  "tier": 7,
+  "name": "Spanish Moss",
+  "soil": "Farmland",
+  "minSeedBed": "None",
+  "growthPoints": 675,
+  "preferences": [
+   "Lush",
+   "Wet",
+   "Swamp",
+   "Forest"
+  ],
+  "requirements": "",
+  "baseDropChance": 0.7,
+  "drops": [
+   {
+    "count": 1,
+    "item": "Spanish Moss",
+    "chance": 100.0
+   }
+  ]
+ },
+ {
+  "tier": 7,
+  "name": "Garnydinia",
+  "soil": "Stone",
+  "minSeedBed": "None",
+  "growthPoints": 850,
+  "preferences": [
+   "Savanna",
+   "Sandy",
+   "Mesa"
+  ],
+  "requirements": "Needs a block of red or yellow garnet or garnet sand below",
+  "baseDropChance": 0.7,
+  "drops": [
+   {
+    "count": 1,
+    "item": "Purified Red Garnet Ore",
+    "chance": 2.5
+   },
+   {
+    "count": 1,
+    "item": "Purified Yellow Garnet Ore",
+    "chance": 2.5
+   },
+   {
+    "count": 1,
+    "item": "Exquisite Yellow Garnet",
+    "chance": 2.5
+   },
+   {
+    "count": 1,
+    "item": "Exquisite Red Garnet",
+    "chance": 2.5
+   },
+   {
+    "count": 1,
+    "item": "Red Garnet Dust",
+    "chance": 22.5
+   },
+   {
+    "count": 1,
+    "item": "Yellow Garnet",
+    "chance": 22.5
+   },
+   {
+    "count": 1,
+    "item": "Yellow Garnet Dust",
+    "chance": 22.5
+   },
+   {
+    "count": 1,
+    "item": "Red Garnet",
+    "chance": 22.5
+   }
+  ]
+ },
+ {
+  "tier": 7,
+  "name": "Creeperweed",
+  "soil": "Farmland",
+  "minSeedBed": "None",
+  "growthPoints": 1000,
+  "preferences": [
+   "Dead",
+   "Spooky"
+  ],
+  "requirements": "",
+  "baseDropChance": 0.7,
+  "drops": [
+   {
+    "count": 1,
+    "item": "Gunpowder",
+    "chance": 100.0
+   }
+  ]
+ },
+ {
+  "tier": 7,
+  "name": "Ember Moss",
+  "soil": "Farmland",
+  "minSeedBed": "None",
+  "growthPoints": 1100,
+  "preferences": [
+   "Hot",
+   "Dry"
+  ],
+  "requirements": "",
+  "baseDropChance": 0.7,
+  "drops": [
+   {
+    "count": 1,
+    "item": "Ember Moss",
+    "chance": 100.0
+   }
+  ]
+ },
+ {
+  "tier": 7,
+  "name": "Argentia",
+  "soil": "Stone",
+  "minSeedBed": "None",
+  "growthPoints": 1400,
+  "preferences": [
+   "Mountain",
+   "Hot"
+  ],
+  "requirements": "Needs a block of silver under it to grow",
+  "baseDropChance": 0.7,
+  "drops": [
+   {
+    "count": 1,
+    "item": "Argentia Leaf",
+    "chance": 100.0
+   }
+  ]
+ },
+ {
+  "tier": 7,
+  "name": "Coffee",
+  "soil": "Farmland",
+  "minSeedBed": "None",
+  "growthPoints": 2800,
+  "preferences": [
+   "Lush",
+   "Wet",
+   "Hot"
+  ],
+  "requirements": "Needs a light level of 9 or higher",
+  "baseDropChance": 0.7,
+  "drops": [
+   {
+    "count": 1,
+    "item": "Coffee",
+    "chance": 100.0
+   }
+  ]
+ },
+ {
+  "tier": 7,
+  "name": "Lazulia",
+  "soil": "Stone",
+  "minSeedBed": "None",
+  "growthPoints": 2800,
+  "preferences": [
+   "Sandy",
+   "Hot"
+  ],
+  "requirements": "Needs a block of lapis under it to grow",
+  "baseDropChance": 0.7,
+  "drops": [
+   {
+    "count": 1,
+    "item": "Lapis Lazuli",
+    "chance": 33.33
+   },
+   {
+    "count": 1,
+    "item": "Lapis Dust",
+    "chance": 66.67
+   }
+  ]
+ },
+ {
+  "tier": 7,
+  "name": "Thaumium Oreberry",
+  "soil": "Stone",
+  "minSeedBed": "None",
+  "growthPoints": 3000,
+  "preferences": [
+   "Magical",
+   "Spooky"
+  ],
+  "requirements": "Needs a block of thaumium below, and a light level of 10 or lower",
+  "baseDropChance": 0.7,
+  "drops": [
+   {
+    "count": 1,
+    "item": "Thaumium Nugget",
+    "chance": 100.0
+   }
+  ]
+ },
+ {
+  "tier": 7,
+  "name": "Meatrose",
+  "soil": "Dirt",
+  "minSeedBed": "None",
+  "growthPoints": 4200,
+  "preferences": [
+   "Magical",
+   "Plains"
+  ],
+  "requirements": "Needs a light level of 9 or higher",
+  "baseDropChance": 0.7,
+  "drops": [
+   {
+    "count": 1,
+    "item": "Raw Beef",
+    "chance": 10.0
+   },
+   {
+    "count": 1,
+    "item": "Raw Porkchop",
+    "chance": 10.0
+   },
+   {
+    "count": 1,
+    "item": "Raw Chicken",
+    "chance": 10.0
+   },
+   {
+    "count": 1,
+    "item": "Raw Cod",
+    "chance": 10.0
+   },
+   {
+    "count": 1,
+    "item": "Pink Dye",
+    "chance": 60.0
+   }
+  ]
+ },
+ {
+  "tier": 7,
+  "name": "Thauminite Oreberry",
+  "soil": "Stone",
+  "minSeedBed": "None",
+  "growthPoints": 4500,
+  "preferences": [
+   "Magical",
+   "Forest"
+  ],
+  "requirements": "Needs a block of thauminite below, and a light level of 10 or lower",
+  "baseDropChance": 0.7,
+  "drops": [
+   {
+    "count": 1,
+    "item": "Thauminite Nugget",
+    "chance": 100.0
+   }
+  ]
+ },
+ {
+  "tier": 7,
+  "name": "Void Metal Oreberry",
+  "soil": "Stone",
+  "minSeedBed": "None",
+  "growthPoints": 4500,
+  "preferences": [
+   "Magical",
+   "Wasteland"
+  ],
+  "requirements": "Needs a block of void below, and a light level of 10 or lower",
+  "baseDropChance": 0.7,
+  "drops": [
+   {
+    "count": 1,
+    "item": "Void Metal Nugget",
+    "chance": 100.0
+   }
+  ]
+ },
+ {
+  "tier": 8,
+  "name": "Evil Ore",
+  "soil": "Netherrack",
+  "minSeedBed": "None",
+  "growthPoints": 1600,
+  "preferences": [
+   "Hot",
+   "Nether",
+   "Dry"
+  ],
+  "requirements": "",
+  "baseDropChance": 0.66,
+  "drops": [
+   {
+    "count": 1,
+    "item": "Certus Quartz Dust",
+    "chance": 16.67
+   },
+   {
+    "count": 1,
+    "item": "Nether Quartz",
+    "chance": 16.67
+   },
+   {
+    "count": 1,
+    "item": "Nether Quartz Dust",
+    "chance": 66.66
+   }
+  ]
+ },
+ {
+  "tier": 8,
+  "name": "Auronia",
+  "soil": "Stone",
+  "minSeedBed": "None",
+  "growthPoints": 3700,
+  "preferences": [
+   "Sandy",
+   "Mesa"
+  ],
+  "requirements": "Needs a block of gold below",
+  "baseDropChance": 0.66,
+  "drops": [
+   {
+    "count": 1,
+    "item": "Auronia Leaf",
+    "chance": 100.0
+   }
+  ]
+ },
+ {
+  "tier": 8,
+  "name": "Silviscus",
+  "soil": "Stone",
+  "minSeedBed": "None",
+  "growthPoints": 3700,
+  "preferences": [
+   "Spooky",
+   "Cold",
+   "Snowy"
+  ],
+  "requirements": "Needs a block of silver below",
+  "baseDropChance": 0.66,
+  "drops": [
+   {
+    "count": 1,
+    "item": "Tiny Pile of Silver Dust",
+    "chance": 100.0
+   }
+  ]
+ },
+ {
+  "tier": 8,
+  "name": "Liveroot",
+  "soil": "Farmland",
+  "minSeedBed": "None",
+  "growthPoints": 4800,
+  "preferences": [
+   "Spooky",
+   "Dense"
+  ],
+  "requirements": "",
+  "baseDropChance": 0.66,
+  "drops": [
+   {
+    "count": 1,
+    "item": "Liveroot Dust",
+    "chance": 75.0
+   },
+   {
+    "count": 1,
+    "item": "Liveroot",
+    "chance": 75.0
+   }
+  ]
+ },
+ {
+  "tier": 8,
+  "name": "Tearstalks",
+  "soil": "Farmland",
+  "minSeedBed": "None",
+  "growthPoints": 4800,
+  "preferences": [
+   "Dead",
+   "Nether"
+  ],
+  "requirements": "",
+  "baseDropChance": 0.66,
+  "drops": [
+   {
+    "count": 1,
+    "item": "Ghast Tear",
+    "chance": 66.66
+   }
+  ]
+ },
+ {
+  "tier": 8,
+  "name": "Withereed",
+  "soil": "Stone",
+  "minSeedBed": "None",
+  "growthPoints": 4800,
+  "preferences": [
+   "Dead",
+   "Spooky"
+  ],
+  "requirements": "Needs a block of coal below",
+  "baseDropChance": 0.66,
+  "drops": [
+   {
+    "count": 1,
+    "item": "Wither Skeleton Skull",
+    "chance": 1.29
+   },
+   {
+    "count": 1,
+    "item": "Skeleton Skull",
+    "chance": 2.58
+   },
+   {
+    "count": 1,
+    "item": "Coal",
+    "chance": 33.33
+   },
+   {
+    "count": 1,
+    "item": "Coal Dust",
+    "chance": 66.67
+   }
+  ]
+ },
+ {
+  "tier": 8,
+  "name": "Knightly Oreberry",
+  "soil": "Stone",
+  "minSeedBed": "None",
+  "growthPoints": 5500,
+  "preferences": [
+   "Spooky",
+   "Dead"
+  ],
+  "requirements": "Needs a block of knightmetal below, and a light level of 10 or lower",
+  "baseDropChance": 0.66,
+  "drops": [
+   {
+    "count": 4,
+    "item": "Armor Shard",
+    "chance": 100.0
+   }
+  ]
+ },
+ {
+  "tier": 9,
+  "name": "Micadia",
+  "soil": "Stone",
+  "minSeedBed": "None",
+  "growthPoints": 1800,
+  "preferences": [
+   "Hills",
+   "Sparse"
+  ],
+  "requirements": "Needs a block of mica or cupronickel coil below",
+  "baseDropChance": 0.63,
+  "drops": [
+   {
+    "count": 1,
+    "item": "Micadia Flower",
+    "chance": 100.0
+   }
+  ]
+ },
+ {
+  "tier": 9,
+  "name": "Titania",
+  "soil": "Stone",
+  "minSeedBed": "EV",
+  "growthPoints": 1800,
+  "preferences": [
+   "Savanna",
+   "Hot"
+  ],
+  "requirements": "IF only, needs a block of titanium, ilmenite, or rutile below",
+  "baseDropChance": 0.63,
+  "drops": [
+   {
+    "count": 1,
+    "item": "Titania Leaf",
+    "chance": 100.0
+   }
+  ]
+ },
+ {
+  "tier": 9,
+  "name": "God of Thunder",
+  "soil": "Stone",
+  "minSeedBed": "HV",
+  "growthPoints": 3600,
+  "preferences": [
+   "Wasteland",
+   "Sparse"
+  ],
+  "requirements": "IF only, needs a block of thorium or thorianite below",
+  "baseDropChance": 0.63,
+  "drops": [
+   {
+    "count": 1,
+    "item": "Thunder Flower",
+    "chance": 100.0
+   }
+  ]
+ },
+ {
+  "tier": 10,
+  "name": "Enderbloom",
+  "soil": "Farmland",
+  "minSeedBed": "None",
+  "growthPoints": 3000,
+  "preferences": [
+   "End",
+   "Cold"
+  ],
+  "requirements": "Needs a block of end stone below",
+  "baseDropChance": 0.6,
+  "drops": [
+   {
+    "count": 1,
+    "item": "Eye of Ender",
+    "chance": 12.5
+   },
+   {
+    "count": 1,
+    "item": "Ender Pearl",
+    "chance": 25.0
+   },
+   {
+    "count": 1,
+    "item": "Enderpearl Dust",
+    "chance": 62.5
+   }
+  ]
+ },
+ {
+  "tier": 10,
+  "name": "Steeleafranks",
+  "soil": "Stone",
+  "minSeedBed": "None",
+  "growthPoints": 6000,
+  "preferences": [
+   "Spooky",
+   "Dead"
+  ],
+  "requirements": "",
+  "baseDropChance": 0.6,
+  "drops": [
+   {
+    "count": 1,
+    "item": "Steeleaf",
+    "chance": 25.0
+   },
+   {
+    "count": 1,
+    "item": "Steeleaf Dust",
+    "chance": 25.0
+   }
+  ]
+ },
+ {
+  "tier": 11,
+  "name": "Platina",
+  "soil": "Stone",
+  "minSeedBed": "HV",
+  "growthPoints": 6600,
+  "preferences": [
+   "Sandy",
+   "Hot"
+  ],
+  "requirements": "IF only, needs a block of platinum or sheldonite below",
+  "baseDropChance": 0.57,
+  "drops": [
+   {
+    "count": 1,
+    "item": "Platina Leaf",
+    "chance": 100.0
+   }
+  ]
+ },
+ {
+  "tier": 12,
+  "name": "Pyrolusium",
+  "soil": "Stone",
+  "minSeedBed": "None",
+  "growthPoints": 2400,
+  "preferences": [
+   "Hot",
+   "Nether"
+  ],
+  "requirements": "Needs a block of manganese or pyrolusite below",
+  "baseDropChance": 0.54,
+  "drops": [
+   {
+    "count": 1,
+    "item": "Pyrolusium Leaf",
+    "chance": 100.0
+   }
+  ]
+ },
+ {
+  "tier": 12,
+  "name": "Scheelinium",
+  "soil": "Stone",
+  "minSeedBed": "EV",
+  "growthPoints": 2400,
+  "preferences": [
+   "Wet",
+   "Cold",
+   "Ocean"
+  ],
+  "requirements": "IF only, needs a block of tungsten, scheelite, or tungstate below",
+  "baseDropChance": 0.54,
+  "drops": [
+   {
+    "count": 1,
+    "item": "Scheelinium Leaf",
+    "chance": 100.0
+   }
+  ]
+ },
+ {
+  "tier": 12,
+  "name": "Reactoria",
+  "soil": "Stone",
+  "minSeedBed": "EV",
+  "growthPoints": 4800,
+  "preferences": [
+   "Hot",
+   "Cold"
+  ],
+  "requirements": "IF only, needs a block of uranium, uraninite, or pitchblende below",
+  "baseDropChance": 0.54,
+  "drops": [
+   {
+    "count": 1,
+    "item": "Reactoria Stem",
+    "chance": 25.0
+   },
+   {
+    "count": 1,
+    "item": "Reactoria Leaf",
+    "chance": 75.0
+   }
+  ]
+ },
+ {
+  "tier": 12,
+  "name": "Diareed",
+  "soil": "Stone",
+  "minSeedBed": "None",
+  "growthPoints": 7200,
+  "preferences": [
+   "Cold",
+   "Sparse"
+  ],
+  "requirements": "Needs a block of diamond below",
+  "baseDropChance": 0.54,
+  "drops": [
+   {
+    "count": 1,
+    "item": "Diamond Dust",
+    "chance": 25.0
+   },
+   {
+    "count": 1,
+    "item": "Diamond",
+    "chance": 75.0
+   }
+  ]
+ },
+ {
+  "tier": 12,
+  "name": "Iridine",
+  "soil": "Stone",
+  "minSeedBed": "IV",
+  "growthPoints": 7200,
+  "preferences": [
+   "Cold",
+   "Snowy"
+  ],
+  "requirements": "IF only, needs a block of iridium below",
+  "baseDropChance": 0.54,
+  "drops": [
+   {
+    "count": 1,
+    "item": "Iridine Leaf",
+    "chance": 75.0
+   }
+  ]
+ },
+ {
+  "tier": 12,
+  "name": "Osmianth",
+  "soil": "Stone",
+  "minSeedBed": "IV",
+  "growthPoints": 7200,
+  "preferences": [
+   "River",
+   "Ocean"
+  ],
+  "requirements": "IF only, needs a block of osmium below",
+  "baseDropChance": 0.54,
+  "drops": [
+   {
+    "count": 1,
+    "item": "Osmianth Flower",
+    "chance": 25.0
+   }
+  ]
+ },
+ {
+  "tier": 12,
+  "name": "Star Wart",
+  "soil": "Stone",
+  "minSeedBed": "IV",
+  "growthPoints": 7200,
+  "preferences": [
+   "Dead",
+   "Nether"
+  ],
+  "requirements": "IF only, needs a block of nether star below",
+  "baseDropChance": 0.54,
+  "drops": [
+   {
+    "count": 1,
+    "item": "Star Wart",
+    "chance": 100.0
+   }
+  ]
+ },
+ {
+  "tier": 12,
+  "name": "Stargatium",
+  "soil": "Stone",
+  "minSeedBed": "IV",
+  "growthPoints": 7200,
+  "preferences": [
+   "Lush",
+   "Wasteland"
+  ],
+  "requirements": "IF only, needs a block of naquadah below",
+  "baseDropChance": 0.54,
+  "drops": [
+   {
+    "count": 1,
+    "item": "Endstone Dust",
+    "chance": 25.0
+   },
+   {
+    "count": 1,
+    "item": "Stargatium Leaf",
+    "chance": 75.0
+   }
+  ]
+ },
+ {
+  "tier": 12,
+  "name": "Transformium",
+  "soil": "Farmland",
+  "minSeedBed": "IV",
+  "growthPoints": 7200,
+  "preferences": [
+   "End",
+   "Cold"
+  ],
+  "requirements": "IF only",
+  "baseDropChance": 0.54,
+  "drops": [
+   {
+    "count": 1,
+    "item": "UUM Berry",
+    "chance": 10.0
+   },
+   {
+    "count": 1,
+    "item": "UUA Berry",
+    "chance": 90.0
+   }
+  ]
+ },
+ {
+  "tier": 13,
+  "name": "Space Flower",
+  "soil": "Farmland",
+  "minSeedBed": "IV",
+  "growthPoints": 15000,
+  "preferences": [
+   "Dead",
+   "Cold",
+   "Dry"
+  ],
+  "requirements": "IF only, needs a block from space below",
+  "baseDropChance": 0.51,
+  "drops": [
+   {
+    "count": 1,
+    "item": "Space Flower",
+    "chance": 100.0
+   }
+  ]
+ },
+ {
+  "tier": 13,
+  "name": "Magical Nightshade",
+  "soil": "Farmland",
+  "minSeedBed": "EV",
+  "growthPoints": 23436,
+  "preferences": [
+   "Magical",
+   "Cold"
+  ],
+  "requirements": "IF only, needs a block of shadow metal below",
+  "baseDropChance": 0.39,
+  "drops": [
+   {
+    "count": 1,
+    "item": "Magic Essence",
+    "chance": 100.0
+   }
+  ]
+ },
+ {
+  "tier": 16,
+  "name": "Primordial Berry",
+  "soil": "Farmland",
+  "minSeedBed": "None",
+  "growthPoints": 375000,
+  "preferences": [
+   "Magical",
+   "End"
+  ],
+  "requirements": "",
+  "baseDropChance": 0.5,
+  "drops": [
+   {
+    "count": 1,
+    "item": "Primordial Pearl",
+    "chance": 100.0
+   }
+  ]
+ }
+]
