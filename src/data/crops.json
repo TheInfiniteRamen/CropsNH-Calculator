@@ -3087,6 +3087,26 @@
   ]
  },
  {
+  "tier": 6,
+  "name": "Thiosulfine",
+  "soil": "Stone",
+  "minSeedBed": "None",
+  "growthPoints": 1200,
+  "preferences": [
+   "Nether",
+   "Hot"
+  ],
+  "requirements": "Needs a block of sulfur or galena below",
+  "baseDropChance": 0.74,
+  "drops": [
+   {
+    "count": 1,
+    "item": "Thiosulfine Flower",
+    "chance": 100.0
+   }
+  ]
+ },
+ {
   "tier": 7,
   "name": "Spanish Moss",
   "soil": "Farmland",
