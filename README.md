@@ -15,4 +15,4 @@ This is a program that will help you calculate your yields for CropsNH crops wit
 - Clean up UI
 
 ## Disclaimer!
-AI was used to template and prototype the program as I am not the best with Javascript. All graphic design, UI design, Data collection, Program review, and testing was performed by myself
+AI was used to template and prototype the program as I am not the best with Javascript. All graphic design, UI design, data collection, program review, and testing was performed by myself
